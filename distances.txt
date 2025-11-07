@@ -1,0 +1,21 @@
+Planet  	Distance(km) 	Orb Vel(km/s)
+Mercury	57900000	47.9
+Venus	108200000	35.0
+Earth	149600000	29.8
+Mars	227900000	24.0
+Jupiter	778600000	13.1
+Saturn	1433500000	9.69
+Uranus	2872500000	6.81
+Neptune	4495100000	5.43
+
+
+
+
+
+
+
+
+
+
+
+
